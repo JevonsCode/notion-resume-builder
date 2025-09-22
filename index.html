@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notion Style Resume Builder</title>
+  <!-- Link to our stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>Notion‑Style Resume Builder</h1>
+      <p class="subtitle">Quickly assemble your resume with a clean, minimal aesthetic</p>
+    </header>
+
+    <!-- Form builder area -->
+    <div class="builder">
+      <!-- Personal information -->
+      <section class="form-section">
+        <h2>Personal Information</h2>
+        <input type="text" class="input-field" id="name" placeholder="Your Name" />
+        <input type="text" class="input-field" id="title" placeholder="Professional Title" />
+        <input type="text" class="input-field" id="contact" placeholder="Contact (Email, Phone)" />
+      </section>
+
+      <!-- Education section -->
+      <section class="form-section" id="education-section">
+        <h2>Education</h2>
+        <div id="education-list"></div>
+        <button type="button" class="add-btn" onclick="addEducation()">Add Education</button>
+      </section>
+
+      <!-- Experience section -->
+      <section class="form-section" id="experience-section">
+        <h2>Experience</h2>
+        <div id="experience-list"></div>
+        <button type="button" class="add-btn" onclick="addExperience()">Add Experience</button>
+      </section>
+
+      <!-- Skills section -->
+      <section class="form-section" id="skills-section">
+        <h2>Skills</h2>
+        <div id="skills-list"></div>
+        <button type="button" class="add-btn" onclick="addSkill()">Add Skill</button>
+      </section>
+
+      <button id="generate-btn" class="generate-btn" onclick="generateResume()">Generate Resume</button>
+    </div>
+
+    <!-- Preview area -->
+    <div id="preview" class="preview" hidden></div>
+  </div>
+
+  <!-- Script with builder logic -->
+  <script src="script.js"></script>
+</body>
+</html>
